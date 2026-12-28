@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chụp ảnh soi da – DaSense</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+        <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="58 24" transform="rotate(-60 16 16)" />
+        <circle cx="16" cy="16" r="5" fill="currentColor" />
+      </svg>
+        DaSense
+      </a>
+      <form id="searchForm" class="search" role="search">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input id="searchInput" type="search" placeholder="Tìm bệnh, bài viết…" aria-label="Tìm trong trang" autocomplete="off" />
+        <div id="searchList" class="search-list" hidden></div>
+      </form>
+      <button id="remindBtn" class="icon" type="button" aria-label="Đặt lịch nhắc tự kiểm tra da" title="Đặt lịch nhắc tự kiểm tra da"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="2" /><path d="M4 10h16M8.5 3v4M15.5 3v4M9 15l2 2 4-4" /></svg></button>
+      <button id="themeBtn" class="icon" type="button" aria-label="Đổi nền sáng hoặc tối" title="Đổi nền sáng hoặc tối"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor" /></svg></button>
+      <div id="account" class="account"></div>
+    </div>
+    <nav aria-label="Trang">
+      <div class="wrap">
+        <a href="index.html">Trang chủ</a>
+        <a href="soi-da.html" aria-current="page">Soi da</a>
+        <a href="cam-nang.html">Cẩm nang da</a>
+        <a href="benh.html">7 nhóm bệnh</a>
+        <a href="lich-su.html">Lịch sử</a>
+        <a id="adminLink" href="admin.html" hidden>Quản trị</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="index.html">Trang chủ</a> <span aria-hidden="true">›</span> Soi da</p>
+    <section class="stage banner">
+      <div class="scope-col">
+        <div id="scope" class="scope">
+          <svg id="ring" class="ring" viewBox="0 0 480 480" aria-hidden="true">
+            <g id="ticks"></g>
+            <g id="arcs"></g>
+          </svg>
+          <input type="file" id="fileInput" class="sr-only" accept=".jpg,.jpeg,.png,.webp,.bmp" aria-label="Chọn ảnh vùng da" />
+          <label for="fileInput" class="lens">
+            <span id="lensEmpty" class="lens-empty">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 8h3l2-3h6l2 3h3v11H4z" /><circle cx="12" cy="13" r="3.5" />
+              </svg>
+              <strong>Chọn ảnh vùng da</strong>
+              <span>hoặc kéo thả, dán bằng Ctrl + V</span>
+            </span>
+            <video id="video" autoplay playsinline muted hidden></video>
+            <img id="preview" alt="Ảnh bạn đã chọn" hidden />
+            <img id="heatmap" class="heatmap" alt="" hidden />
+          </label>
+        </div>
+        <ul id="legend" class="legend" hidden>
+          <li class="danger">Ác tính</li>
+          <li class="warning">Tiền ung thư</li>
+          <li class="safe">Lành tính</li>
+        </ul>
+        <label id="heatToggle" class="check center" hidden><input type="checkbox" id="heatInput" /> Hiện vùng mô hình chú ý</label>
+      </div>
+
+      <div class="panel">
+        <div id="intro">
+          <h1>Soi thử một nốt trên da</h1>
+          <p class="lead">Tải ảnh lên hoặc chụp trực tiếp vùng da. DaSense so ảnh với 7 nhóm tổn thương da và cho biết ảnh giống nhóm nào nhất.</p>
+        </div>
+
+        <div id="result" hidden>
+          <p id="riskBadge" class="risk"></p>
+          <h2 id="topName" tabindex="-1"></h2>
+          <p id="topEn" class="en" lang="en"></p>
+          <p class="score"><strong id="topConfidence"></strong> điểm mô hình, theo <span id="usedModel"></span></p>
+          <p id="notice" class="notice" hidden></p>
+          <h3>Bạn nên làm gì</h3>
+          <p id="advice"></p>
+        </div>
+
+        <label id="saveRow" class="check"><input type="checkbox" id="saveInput" /> Lưu ảnh nhỏ và kết quả vào Lịch sử của tôi</label>
+        <p id="saveLogin" class="note save-login" hidden><a href="tai-khoan.html?next=soi-da.html">Đăng nhập</a> để lưu kết quả vào Lịch sử.</p>
+        <p class="note privacy-note">Ảnh được gửi tới máy chủ DaSense để phân tích; ảnh gốc không được lưu. DaSense ghi nhãn dự đoán và điểm để thống kê sử dụng. Ảnh thu nhỏ và kết quả chỉ lưu khi bạn chọn ô trên. Bạn có thể xóa lịch sử tại trang <a href="lich-su.html">Lịch sử</a>. Dữ liệu ứng dụng nằm trong thư mục <code>%LOCALAPPDATA%\DaSense</code> trên máy chạy máy chủ.</p>
+
+        <div class="actions">
+          <button id="shootBtn" class="btn primary" type="button" hidden>Chụp</button>
+          <button id="cancelBtn" class="btn" type="button" hidden>Tắt camera</button>
+          <button id="analyzeBtn" class="btn primary" type="button" hidden>Phân tích ảnh</button>
+          <button id="uploadBtn" class="btn primary" type="button">Tải ảnh lên</button>
+          <button id="cameraBtn" class="btn" type="button">Chụp bằng camera</button>
+          <button id="resetBtn" class="btn" type="button" hidden>Xóa ảnh</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+        <p class="disclaimer">Kết quả chỉ để tham khảo, không thay thế chẩn đoán của bác sĩ. Mô hình được huấn luyện với 7 nhóm trong HAM10000; ảnh ngoài các nhóm này vẫn có thể bị xếp nhầm. Bộ lọc đầu vào chỉ là kiểm tra sơ bộ.</p>
+      </div>
+    </section>
+
+    <section id="treatment" class="treatment" hidden>
+      <h2>Hướng điều trị tham khảo</h2>
+      <p id="treatNote" class="notice"></p>
+      <div id="treatList"></div>
+      <p class="treat-avoid"><b>Không tự làm tại nhà:</b> cắt, đốt, chấm axit, đắp lá hay tự mua thuốc bôi. Việc này có thể che mất dấu hiệu ung thư, gây nhiễm trùng và để lại sẹo.</p>
+    </section>
+
+    <section id="allSection" class="all" hidden>
+      <h2>Cả 7 nhóm</h2>
+      <p>Bấm vào một nhóm để đọc mô tả.</p>
+      <div id="allList"></div>
+    </section>
+
+    <section id="cach-chup" class="guide">
+      <h2>Chụp thế nào cho rõ</h2>
+      <ul>
+        <li><strong>Đặt nốt ở giữa.</strong> Chụp gần, chừa một chút da xung quanh.</li>
+        <li><strong>Dùng ánh sáng đều.</strong> Đứng gần cửa sổ, tránh bóng đổ và đèn flash gắt.</li>
+        <li><strong>Lấy nét trước khi chụp.</strong> Ảnh mờ làm kết quả kém tin cậy.</li>
+        <li><strong>Không dùng bộ lọc.</strong> Màu sắc thật rất quan trọng.</li>
+      </ul>
+    </section>
+
+    <section id="abcde" class="abcde">
+      <h2>Tự kiểm tra nốt ruồi bằng quy tắc ABCDE</h2>
+      <p>Có một dấu hiệu dưới đây thì nên đi khám da liễu, dù kết quả ở trên là gì.</p>
+      <dl>
+        <div><dt>A</dt><dd><strong>Bất đối xứng</strong>Hai nửa của nốt không giống nhau.</dd></div>
+        <div><dt>B</dt><dd><strong>Bờ viền</strong>Viền lởm chởm, nhòe hoặc không rõ.</dd></div>
+        <div><dt>C</dt><dd><strong>Màu sắc</strong>Nhiều màu trong cùng một nốt.</dd></div>
+        <div><dt>D</dt><dd><strong>Đường kính</strong>Lớn hơn khoảng 6 mm.</dd></div>
+        <div><dt>E</dt><dd><strong>Thay đổi</strong>Đổi kích thước, hình dạng hoặc màu theo thời gian.</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <div class="fabs">
+    <button id="topBtn" class="fab" type="button" aria-label="Lên đầu trang" hidden><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5" /></svg></button>
+    <a id="cameraFab" class="fab main" href="soi-da.html?chup=1" aria-label="Chụp ảnh da"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" /><circle cx="12" cy="13" r="3.5" /></svg></a>
+  </div>
+
+  <dialog id="remindBox" aria-labelledby="remindTitle">
+    <form method="dialog">
+      <h2 id="remindTitle">Nhắc tự kiểm tra da</h2>
+      <p>Chọn ngày bắt đầu. Bạn sẽ nhận một file lịch, mở bằng Google Calendar, Outlook hoặc lịch điện thoại. Lịch lặp lại mỗi tháng.</p>
+      <label>Ngày bắt đầu <input type="date" id="remindDate" required /></label>
+      <div class="actions">
+        <button id="remindSave" class="btn primary" type="button">Tải lịch nhắc</button>
+        <button class="btn" value="cancel" formnovalidate>Đóng</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="art.js"></script>
+  <script src="content.js"></script>
+  <script src="common.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

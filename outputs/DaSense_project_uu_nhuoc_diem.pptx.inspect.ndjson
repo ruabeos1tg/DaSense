@@ -1,0 +1,271 @@
+{"kind":"deck","id":"pr/hab6ot","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"ĐỒ ÁN TRÍ TUỆ NHÂN TẠO","textShapes":7}
+{"kind":"textbox","id":"sh/i1w3yp8f","slide":1,"text":"ĐỒ ÁN TRÍ TUỆ NHÂN TẠO","textPreview":"ĐỒ ÁN TRÍ TUỆ NHÂN TẠO","textChars":22,"textLines":1,"bbox":[68,54,560,24]}
+{"kind":"shape","id":"sh/547294r6","slide":1,"bbox":[68,94,76,5]}
+{"kind":"textbox","id":"sh/k3yl0zql","slide":1,"text":"DaSense","textPreview":"DaSense","textChars":7,"textLines":1,"bbox":[68,183,780,82]}
+{"kind":"textbox","id":"sh/7qp4be9c","slide":1,"text":"Nhận diện tổn thương da từ ảnh","textPreview":"Nhận diện tổn thương da từ ảnh","textChars":30,"textLines":1,"bbox":[68,275,1020,78]}
+{"kind":"textbox","id":"sh/65g3298r","slide":1,"text":"Website hỗ trợ tham khảo 7 nhóm tổn thương da bằng thị giác máy tính","textPreview":"Website hỗ trợ tham khảo 7 nhóm tổn thương da bằng thị giác máy tính","textChars":68,"textLines":1,"bbox":[70,382,810,72]}
+{"kind":"shape","id":"sh/ts7md4r2","slide":1,"bbox":[70,512,386,54]}
+{"kind":"textbox","id":"sh/sryl4zqx","slide":1,"text":"Mamba  +  chú ý đa tỷ lệ","textPreview":"Mamba  +  chú ý đa tỷ lệ","textChars":24,"textLines":1,"bbox":[92,526,340,30]}
+{"kind":"textbox","id":"sh/fu94fe98","slide":1,"text":"Prototype nghiên cứu • 2026","textPreview":"Prototype nghiên cứu • 2026","textChars":27,"textLines":1,"bbox":[70,640,430,24]}
+{"kind":"textbox","id":"sh/utg3698n","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":""}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":11}
+{"kind":"textbox","id":"sh/mxgjm5s7","slide":2,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/9072xkry","slide":2,"text":"DaSense hỗ trợ sàng lọc ảnh ban đầu","textPreview":"DaSense hỗ trợ sàng lọc ảnh ban đầu","textChars":35,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/ozy1ofad","slide":2,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/b29kza94","slide":2,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/a10jqpsj","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/x4r21kru","slide":2,"text":"MỤC TIÊU","textPreview":"MỤC TIÊU","textChars":8,"textLines":1,"bbox":[78,206,420,20]}
+{"kind":"textbox","id":"sh/w3i1sfa9","slide":2,"text":"Đưa ảnh tổn thương da vào mô hình và xếp hạng 7 nhóm gần nhất.","textPreview":"Đưa ảnh tổn thương da vào mô hình và xếp hạng 7 nhóm gần nhất.","textChars":62,"textLines":1,"bbox":[78,244,478,112]}
+{"kind":"textbox","id":"sh/r65knqtk","slide":2,"text":"Người dùng có thể tải ảnh hoặc chụp trực tiếp, xem điểm từng nhóm và lưu lịch sử khi muốn.","textPreview":"Người dùng có thể tải ảnh hoặc chụp trực tiếp, xem điểm từng nhóm và lưu lịch sử khi muốn.","textChars":90,"textLines":1,"bbox":[78,382,478,118]}
+{"kind":"shape","id":"sh/q5wjelsz","slide":2,"bbox":[623,205,2,350]}
+{"kind":"textbox","id":"sh/ove9o7yd","slide":2,"text":"PHẠM VI","textPreview":"PHẠM VI","textChars":7,"textLines":1,"bbox":[686,206,420,20]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"text":"Tham khảo, không thay thế bác sĩ.","textPreview":"Tham khảo, không thay thế bác sĩ.","textChars":33,"textLines":1,"bbox":[686,244,490,82]}
+{"kind":"textbox","id":"sh/mtwrmxg7","slide":2,"text":"Mô hình chỉ biết 7 nhãn của HAM10000. Ảnh khác vẫn có thể bị xếp nhầm; kết quả không phải chẩn đoán y khoa.","textPreview":"Mô hình chỉ biết 7 nhãn của HAM10000. Ảnh khác vẫn có thể bị xếp nhầm; kết quả không phải chẩn đoán y khoa.","textChars":107,"textLines":1,"bbox":[686,355,475,142]}
+{"kind":"shape","id":"sh/nu58f2hs","slide":2,"bbox":[686,530,470,48]}
+{"kind":"textbox","id":"sh/wjy9sry9","slide":2,"text":"Luôn đi khám nếu nốt thay đổi hoặc đáng lo.","textPreview":"Luôn đi khám nếu nốt thay đổi hoặc đáng lo.","textChars":43,"textLines":1,"bbox":[704,541,438,28]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":""}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":17}
+{"kind":"textbox","id":"sh/by1svqlc","slide":3,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/cza94vmx","slide":3,"text":"Bản hiện tại đã có đủ luồng web chính","textPreview":"Bản hiện tại đã có đủ luồng web chính","textChars":37,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/d0jax03i","slide":3,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/298ryl4v","slide":3,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/3ah8rqlg","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/obq90bml","slide":3,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,210,60,36]}
+{"kind":"shape","id":"sh/pcjqtg36","slide":3,"bbox":[72,262,232,2]}
+{"kind":"textbox","id":"sh/m5cra54z","slide":3,"text":"Giao diện","textPreview":"Giao diện","textChars":9,"textLines":1,"bbox":[72,294,240,34]}
+{"kind":"textbox","id":"sh/n6ls3alk","slide":3,"text":"Trang chủ, soi da, cẩm nang, bài viết và 7 nhóm bệnh.","textPreview":"Trang chủ, soi da, cẩm nang, bài viết và 7 nhóm bệnh.","textChars":53,"textLines":1,"bbox":[72,348,240,120]}
+{"kind":"textbox","id":"sh/n2l4fq98","slide":3,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[370,210,60,36]}
+{"kind":"shape","id":"sh/m1c3mlsn","slide":3,"bbox":[370,262,232,2]}
+{"kind":"textbox","id":"sh/943mhgre","slide":3,"text":"Backend","textPreview":"Backend","textChars":7,"textLines":1,"bbox":[370,294,240,34]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"text":"Flask API nhận ảnh, gọi mô hình và trả kết quả.","textPreview":"Flask API nhận ảnh, gọi mô hình và trả kết quả.","textChars":47,"textLines":1,"bbox":[370,348,240,120]}
+{"kind":"textbox","id":"sh/v6l4jq94","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[668,210,60,36]}
+{"kind":"shape","id":"sh/a5c3ql8z","slide":3,"bbox":[668,262,232,2]}
+{"kind":"textbox","id":"sh/x8nml0ra","slide":3,"text":"Tài khoản","textPreview":"Tài khoản","textChars":9,"textLines":1,"bbox":[668,294,240,34]}
+{"kind":"textbox","id":"sh/w7ulsvqp","slide":3,"text":"Đăng nhập, lịch sử riêng và trang quản trị.","textPreview":"Đăng nhập, lịch sử riêng và trang quản trị.","textChars":43,"textLines":1,"bbox":[668,348,240,120]}
+{"kind":"textbox","id":"sh/ja54na9g","slide":3,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[966,210,60,36]}
+{"kind":"shape","id":"sh/i9w3u58v","slide":3,"bbox":[966,262,232,4]}
+{"kind":"textbox","id":"sh/e10f2twf","slide":3,"text":"Đầu vào","textPreview":"Đầu vào","textChars":7,"textLines":1,"bbox":[966,294,240,34]}
+{"kind":"textbox","id":"sh/f29gbyx0","slide":3,"text":"Có cổng màu da sơ bộ và cảnh báo ảnh tối hoặc mờ.","textPreview":"Có cổng màu da sơ bộ và cảnh báo ảnh tối hoặc mờ.","textChars":49,"textLines":1,"bbox":[966,348,240,120]}
+{"kind":"textbox","id":"sh/03ix43e5","slide":3,"text":"Mamba có trong mã nguồn; website hiện chạy MobileNetV2.","textPreview":"Mamba có trong mã nguồn; website hiện chạy MobileNetV2.","textChars":55,"textLines":1,"bbox":[72,528,1118,42]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":""}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":22}
+{"kind":"textbox","id":"sh/e9sj2tsv","slide":4,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/1cj2d8b6","slide":4,"text":"Đầu ra được giới hạn ở 7 nhãn","textPreview":"Đầu ra được giới hạn ở 7 nhãn","textChars":29,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/0ba143al","slide":4,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/rm1k7yt4","slide":4,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/ql8jytsj","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/doj29oba","slide":4,"text":"Tiền ung thư","textPreview":"Tiền ung thư","textChars":12,"textLines":1,"bbox":[78,210,330,36]}
+{"kind":"shape","id":"sh/sna103ap","slide":4,"bbox":[78,258,320,4]}
+{"kind":"textbox","id":"sh/3ihk3et8","slide":4,"text":"akiec","textPreview":"akiec","textChars":5,"textLines":1,"bbox":[78,286,74,28]}
+{"kind":"textbox","id":"sh/ih8ju9sn","slide":4,"text":"Dày sừng ánh sáng / Bowen","textPreview":"Dày sừng ánh sáng / Bowen","textChars":25,"textLines":1,"bbox":[162,286,250,54]}
+{"kind":"textbox","id":"sh/kbm987y5","slide":4,"text":"Ác tính","textPreview":"Ác tính","textChars":7,"textLines":1,"bbox":[470,210,330,36]}
+{"kind":"shape","id":"sh/5cva1cfq","slide":4,"bbox":[470,258,320,4]}
+{"kind":"textbox","id":"sh/i94r6xgz","slide":4,"text":"bcc","textPreview":"bcc","textChars":3,"textLines":1,"bbox":[470,286,74,28]}
+{"kind":"textbox","id":"sh/jadsz2xk","slide":4,"text":"Ung thư biểu mô tế bào đáy","textPreview":"Ung thư biểu mô tế bào đáy","textChars":26,"textLines":1,"bbox":[554,286,250,54]}
+{"kind":"textbox","id":"sh/w72947yt","slide":4,"text":"mel","textPreview":"mel","textChars":3,"textLines":1,"bbox":[470,358,74,28]}
+{"kind":"textbox","id":"sh/x8vaxsfe","slide":4,"text":"Ung thư hắc tố","textPreview":"Ung thư hắc tố","textChars":14,"textLines":1,"bbox":[554,358,250,54]}
+{"kind":"textbox","id":"sh/a5kr2xg3","slide":4,"text":"Lành tính","textPreview":"Lành tính","textChars":9,"textLines":1,"bbox":[862,210,330,36]}
+{"kind":"shape","id":"sh/v6tsv2xo","slide":4,"bbox":[862,258,320,4]}
+{"kind":"textbox","id":"sh/g36tgryd","slide":4,"text":"bkl","textPreview":"bkl","textChars":3,"textLines":1,"bbox":[862,286,74,28]}
+{"kind":"textbox","id":"sh/h4fa9wfy","slide":4,"text":"Dày sừng lành tính","textPreview":"Dày sừng lành tính","textChars":18,"textLines":1,"bbox":[946,286,250,54]}
+{"kind":"textbox","id":"sh/p0batw72","slide":4,"text":"df","textPreview":"df","textChars":2,"textLines":1,"bbox":[862,358,74,28]}
+{"kind":"textbox","id":"sh/oz29krqh","slide":4,"text":"U sợi bì","textPreview":"U sợi bì","textChars":8,"textLines":1,"bbox":[946,358,250,54]}
+{"kind":"textbox","id":"sh/3ytsrmpw","slide":4,"text":"nv","textPreview":"nv","textChars":2,"textLines":1,"bbox":[862,430,74,28]}
+{"kind":"textbox","id":"sh/2xkrih8b","slide":4,"text":"Nốt ruồi hắc tố","textPreview":"Nốt ruồi hắc tố","textChars":15,"textLines":1,"bbox":[946,430,250,54]}
+{"kind":"textbox","id":"sh/1wbapc7q","slide":4,"text":"vasc","textPreview":"vasc","textChars":4,"textLines":1,"bbox":[862,502,74,28]}
+{"kind":"textbox","id":"sh/gv29g7q5","slide":4,"text":"Tổn thương mạch máu","textPreview":"Tổn thương mạch máu","textChars":19,"textLines":1,"bbox":[946,502,250,54]}
+{"kind":"textbox","id":"sh/fu9sn2p0","slide":4,"text":"Mề đay, chàm, nấm và nhiều bệnh da khác nằm ngoài phạm vi phân loại.","textPreview":"Mề đay, chàm, nấm và nhiều bệnh da khác nằm ngoài phạm vi phân loại.","textChars":68,"textLines":1,"bbox":[78,578,1080,34]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":""}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":12}
+{"kind":"textbox","id":"sh/qd0bahob","slide":5,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/dgbulwnm","slide":5,"text":"Website hiện chạy MobileNetV2","textPreview":"Website hiện chạy MobileNetV2","textChars":29,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/cf2tcr61","slide":5,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/z2tcnm5s","slide":5,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/yhkbe1o7","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/l4bupwny","slide":5,"text":"ĐANG HOẠT ĐỘNG","textPreview":"ĐANG HOẠT ĐỘNG","textChars":14,"textLines":1,"bbox":[78,204,460,20]}
+{"kind":"textbox","id":"sh/032tgr6d","slide":5,"text":"MobileNetV2","textPreview":"MobileNetV2","textChars":11,"textLines":1,"bbox":[78,246,480,46]}
+{"kind":"textbox","id":"sh/n6dcr65o","slide":5,"text":"TensorFlow / Keras\nFile: backend/model/skin_model.h5\nLà mô hình đang được nạp trên bản hiện tại.","textPreview":"TensorFlow / Keras | File: backend/model/skin_model.h5 | Là mô hình đang được nạp trên bản hiện tại.","textChars":96,"textLines":3,"bbox":[78,310,470,132]}
+{"kind":"shape","id":"sh/m5kbi1oj","slide":5,"bbox":[78,470,484,70]}
+{"kind":"textbox","id":"sh/w32dkbuh","slide":5,"text":"Có sẵn trong dự án","textPreview":"Có sẵn trong dự án","textChars":18,"textLines":1,"bbox":[100,489,430,32]}
+{"kind":"shape","id":"sh/x4vedgvm","slide":5,"bbox":[639,204,2,352]}
+{"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"text":"MÔ HÌNH NGHIÊN CỨU","textPreview":"MÔ HÌNH NGHIÊN CỨU","textChars":18,"textLines":1,"bbox":[692,204,440,20]}
+{"kind":"textbox","id":"sh/v2twb6dw","slide":5,"text":"Mamba + MSA","textPreview":"Mamba + MSA","textChars":11,"textLines":1,"bbox":[692,246,480,46]}
+{"kind":"textbox","id":"sh/k7mxovud","slide":5,"text":"PyTorch\nKiến trúc và pipeline huấn luyện đã có.\nCheckpoint skin_mamba.pt chưa có trong thư mục models/.","textPreview":"PyTorch | Kiến trúc và pipeline huấn luyện đã có. | Checkpoint skin_mamba.pt chưa có trong thư mục models/.","textChars":103,"textLines":3,"bbox":[692,310,480,132]}
+{"kind":"shape","id":"sh/58vehgvy","slide":5,"bbox":[692,470,484,70]}
+{"kind":"textbox","id":"sh/i54fmlc7","slide":5,"text":"Website sẽ tự dùng khi có checkpoint","textPreview":"Website sẽ tự dùng khi có checkpoint","textChars":36,"textLines":1,"bbox":[714,489,438,32]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":""}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":21}
+{"kind":"textbox","id":"sh/lkrqp4ra","slide":6,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/yhg7epsj","slide":6,"text":"Mamba nối đặc trưng cục bộ với ngữ cảnh ảnh","textPreview":"Mamba nối đặc trưng cục bộ với ngữ cảnh ảnh","textChars":43,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/zi98nu94","slide":6,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/87ipkzal","slide":6,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/98rqt4r6","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"shape","id":"sh/ml07i9sv","slide":6,"bbox":[60,270,220,194]}
+{"kind":"textbox","id":"sh/7m98ru9g","slide":6,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[80,290,50,24]}
+{"kind":"textbox","id":"sh/oryp8fah","slide":6,"text":"MobileNetV2","textPreview":"MobileNetV2","textChars":11,"textLines":1,"bbox":[80,328,180,38]}
+{"kind":"textbox","id":"sh/pc76hkr2","slide":6,"text":"Trích xuất bản đồ\n14 × 14 × 96","textPreview":"Trích xuất bản đồ | 14 × 14 × 96","textChars":30,"textLines":2,"bbox":[80,382,180,66]}
+{"kind":"shape","id":"sh/h4bupgn6","slide":6,"bbox":[340,270,220,194]}
+{"kind":"textbox","id":"sh/w32twb6l","slide":6,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[360,290,50,24]}
+{"kind":"textbox","id":"sh/v2tcn650","slide":6,"text":"MSA","textPreview":"MSA","textChars":3,"textLines":1,"bbox":[360,328,180,38]}
+{"kind":"textbox","id":"sh/u1kbu1ov","slide":6,"text":"Ba nhánh kernel\n3 × 3, 5 × 5, 7 × 7","textPreview":"Ba nhánh kernel | 3 × 3, 5 × 5, 7 × 7","textChars":35,"textLines":2,"bbox":[360,382,180,66]}
+{"kind":"shape","id":"sh/5svutgni","slide":6,"bbox":[620,270,240,194]}
+{"kind":"textbox","id":"sh/47mt0b6x","slide":6,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[640,290,50,24]}
+{"kind":"textbox","id":"sh/j6dcr65c","slide":6,"text":"BiMamba × 2","textPreview":"BiMamba × 2","textChars":11,"textLines":1,"bbox":[640,328,200,38]}
+{"kind":"textbox","id":"sh/i54bylor","slide":6,"text":"Quét chuỗi vùng ảnh\nthuận và ngược","textPreview":"Quét chuỗi vùng ảnh | thuận và ngược","textChars":34,"textLines":2,"bbox":[640,382,200,66]}
+{"kind":"shape","id":"sh/twfux0ne","slide":6,"bbox":[920,270,300,194]}
+{"kind":"textbox","id":"sh/svmt4v6t","slide":6,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[940,290,50,24]}
+{"kind":"textbox","id":"sh/cbe5g3ih","slide":6,"text":"Phân loại","textPreview":"Phân loại","textChars":9,"textLines":1,"bbox":[940,328,260,38]}
+{"kind":"textbox","id":"sh/dcnm98zm","slide":6,"text":"Gộp đặc trưng\n→ điểm cho 7 lớp","textPreview":"Gộp đặc trưng | → điểm cho 7 lớp","textChars":30,"textLines":2,"bbox":[940,382,260,66]}
+{"kind":"textbox","id":"sh/qpwnet0b","slide":6,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[287,343,38,44]}
+{"kind":"textbox","id":"sh/bq547yhw","slide":6,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[567,343,38,44]}
+{"kind":"textbox","id":"sh/0fy5k3id","slide":6,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[867,343,38,44]}
+{"kind":"textbox","id":"sh/lg76d8zy","slide":6,"text":"MSA chọn tỷ lệ phù hợp; Mamba truyền thông tin giữa các vùng ảnh theo hai chiều.","textPreview":"MSA chọn tỷ lệ phù hợp; Mamba truyền thông tin giữa các vùng ảnh theo hai chiều.","textChars":80,"textLines":1,"bbox":[72,522,1120,38]}
+{"kind":"textbox","id":"sh/ydgnit07","slide":6,"text":"Đây là kiến trúc của biến thể full trong backend/mamba_model.py.","textPreview":"Đây là kiến trúc của biến thể full trong backend/mamba_model.py.","textChars":64,"textLines":1,"bbox":[72,572,1120,30]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":""}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":20}
+{"kind":"textbox","id":"sh/batcbq94","slide":7,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/cb2tkvap","slide":7,"text":"Ảnh được kiểm tra trước khi dự đoán","textPreview":"Ảnh được kiểm tra trước khi dự đoán","textChars":35,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/dcbud0ra","slide":7,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/ydkbm5sv","slide":7,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/zedcfa9g","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"shape","id":"sh/kzmdova1","slide":7,"bbox":[80,198,48,48]}
+{"kind":"textbox","id":"sh/l0vuh0rm","slide":7,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[80,208,48,25]}
+{"kind":"textbox","id":"sh/eh0ba1sr","slide":7,"text":"Chụp / tải ảnh","textPreview":"Chụp / tải ảnh","textChars":14,"textLines":1,"bbox":[158,199,260,32]}
+{"kind":"textbox","id":"sh/fi9c369c","slide":7,"text":"JPG, PNG, WEBP hoặc BMP","textPreview":"JPG, PNG, WEBP hoặc BMP","textChars":23,"textLines":1,"bbox":[426,199,720,42]}
+{"kind":"shape","id":"sh/baxkjqlk","slide":7,"bbox":[102,250,2,27]}
+{"kind":"shape","id":"sh/a9ojq5kz","slide":7,"bbox":[80,282,48,48]}
+{"kind":"textbox","id":"sh/xcz2l03q","slide":7,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[80,292,48,25]}
+{"kind":"textbox","id":"sh/cbq1sv25","slide":7,"text":"Kiểm tra ảnh","textPreview":"Kiểm tra ảnh","textChars":12,"textLines":1,"bbox":[158,283,260,32]}
+{"kind":"textbox","id":"sh/n6x0fqlo","slide":7,"text":"Đọc ảnh, xoay đúng chiều, rà màu da sơ bộ","textPreview":"Đọc ảnh, xoay đúng chiều, rà màu da sơ bộ","textChars":41,"textLines":1,"bbox":[426,283,720,42]}
+{"kind":"shape","id":"sh/25ojml43","slide":7,"bbox":[102,334,2,27]}
+{"kind":"shape","id":"sh/p8fih03e","slide":7,"bbox":[80,366,48,48]}
+{"kind":"textbox","id":"sh/o761ov2t","slide":7,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[80,376,48,25]}
+{"kind":"textbox","id":"sh/f2d0b6lc","slide":7,"text":"Tiền xử lý","textPreview":"Tiền xử lý","textChars":10,"textLines":1,"bbox":[158,367,260,32]}
+{"kind":"textbox","id":"sh/eh4jil4r","slide":7,"text":"Đổi kích thước 224 × 224 và chuẩn hóa","textPreview":"Đổi kích thước 224 × 224 và chuẩn hóa","textChars":37,"textLines":1,"bbox":[426,367,720,42]}
+{"kind":"shape","id":"sh/id4ju1oz","slide":7,"bbox":[102,418,2,27]}
+{"kind":"shape","id":"sh/jedkn654","slide":7,"bbox":[80,450,48,48]}
+{"kind":"textbox","id":"sh/4fm1wb6p","slide":7,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[80,460,48,25]}
+{"kind":"textbox","id":"sh/50v2pgna","slide":7,"text":"Suy luận","textPreview":"Suy luận","textChars":8,"textLines":1,"bbox":[158,451,260,32]}
+{"kind":"textbox","id":"sh/q143ylov","slide":7,"text":"Mô hình trả điểm cho 7 nhóm","textPreview":"Mô hình trả điểm cho 7 nhóm","textChars":27,"textLines":1,"bbox":[426,451,720,42]}
+{"kind":"shape","id":"sh/r2dkrq5g","slide":7,"bbox":[102,502,2,27]}
+{"kind":"shape","id":"sh/s3ml0v61","slide":7,"bbox":[80,534,48,48]}
+{"kind":"textbox","id":"sh/d4f2t0nm","slide":7,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[80,544,48,25]}
+{"kind":"textbox","id":"sh/e5o32lor","slide":7,"text":"Hiển thị","textPreview":"Hiển thị","textChars":8,"textLines":1,"bbox":[158,535,260,32]}
+{"kind":"textbox","id":"sh/f6xkvq5c","slide":7,"text":"Xếp hạng, cảnh báo và lưu lịch sử tùy chọn","textPreview":"Xếp hạng, cảnh báo và lưu lịch sử tùy chọn","textChars":42,"textLines":1,"bbox":[426,535,720,42]}
+{"kind":"shape","id":"sh/p0zmlk7u","slide":7,"bbox":[158,622,990,1]}
+{"kind":"textbox","id":"sh/ozq5szq9","slide":7,"text":"Cổng màu da là heuristic; ảnh có màu tương tự da vẫn có thể lọt qua.","textPreview":"Cổng màu da là heuristic; ảnh có màu tương tự da vẫn có thể lọt qua.","textChars":68,"textLines":1,"bbox":[158,630,960,28]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":16}
+{"kind":"textbox","id":"sh/elkf2pg7","slide":8,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/18byd4zy","slide":8,"text":"Kết quả cho biết mô hình đang nghiêng về đâu","textPreview":"Kết quả cho biết mô hình đang nghiêng về đâu","textChars":44,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/g72x4zyd","slide":8,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/ri9g7uhw","slide":8,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/6h0fypgb","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/tkby9kzm","slide":8,"text":"MÀN HÌNH KẾT QUẢ","textPreview":"MÀN HÌNH KẾT QUẢ","textChars":16,"textLines":1,"bbox":[78,204,430,20]}
+{"kind":"textbox","id":"sh/sjix0zy1","slide":8,"text":"Top class","textPreview":"Top class","textChars":9,"textLines":1,"bbox":[78,244,266,30]}
+{"kind":"shape","id":"sh/je9g3ahk","slide":8,"bbox":[78,288,466,92]}
+{"kind":"textbox","id":"sh/id0fu50z","slide":8,"text":"Nhãn đứng đầu","textPreview":"Nhãn đứng đầu","textChars":13,"textLines":1,"bbox":[102,305,405,28]}
+{"kind":"textbox","id":"sh/o7ydoret","slide":8,"text":"Tên nhóm  +  điểm mô hình","textPreview":"Tên nhóm  +  điểm mô hình","textChars":25,"textLines":1,"bbox":[102,341,405,30]}
+{"kind":"textbox","id":"sh/98rehwve","slide":8,"text":"Các nhóm còn lại","textPreview":"Các nhóm còn lại","textChars":16,"textLines":1,"bbox":[78,410,300,30]}
+{"kind":"shape","id":"sh/m5gvmhwn","slide":8,"bbox":[78,452,414,13]}
+{"kind":"shape","id":"sh/n6pwfmd8","slide":8,"bbox":[78,452,339.48,13]}
+{"kind":"shape","id":"sh/0jydkreh","slide":8,"bbox":[78,483,414,13]}
+{"kind":"shape","id":"sh/1k7edwv2","slide":8,"bbox":[78,483,252.54,13]}
+{"kind":"shape","id":"sh/ehgvihwr","slide":8,"bbox":[78,514,414,13]}
+{"kind":"shape","id":"sh/zipwbmdc","slide":8,"bbox":[78,514,157.32,13]}
+{"kind":"shape","id":"sh/kfixwbe1","slide":8,"bbox":[78,545,414,13]}
+{"kind":"shape","id":"sh/lgbepgvm","slide":8,"bbox":[78,545,95.22,13]}
+{"kind":"textbox","id":"sh/tw7e9gnq","slide":8,"text":"Minh họa dạng thanh; không phải số liệu dự đoán thật.","textPreview":"Minh họa dạng thanh; không phải số liệu dự đoán thật.","textChars":53,"textLines":1,"bbox":[78,582,490,25]}
+{"kind":"shape","id":"sh/svydgb65","slide":8,"bbox":[630,204,2,386]}
+{"kind":"shape","id":"sh/7u5w765k","slide":8,"bbox":[688,231,8,8]}
+{"kind":"textbox","id":"sh/6twve1oz","slide":8,"text":"Cảnh báo phân vân","textPreview":"Cảnh báo phân vân","textChars":17,"textLines":1,"bbox":[711,226,469,28]}
+{"kind":"textbox","id":"sh/5sne5wne","slide":8,"text":"Điểm thấp hoặc hai lớp đầu gần nhau sẽ được nhắc lại.","textPreview":"Điểm thấp hoặc hai lớp đầu gần nhau sẽ được nhắc lại.","textChars":53,"textLines":1,"bbox":[711,262,469,68]}
+{"kind":"shape","id":"sh/kredcr6t","slide":8,"bbox":[688,361,8,8]}
+{"kind":"textbox","id":"sh/jq5w365o","slide":8,"text":"Gợi ý chụp lại","textPreview":"Gợi ý chụp lại","textChars":14,"textLines":1,"bbox":[711,356,469,28]}
+{"kind":"textbox","id":"sh/i5wva1o3","slide":8,"text":"Cảnh báo ảnh tối, sáng gắt, thiếu tương phản hoặc mờ.","textPreview":"Cảnh báo ảnh tối, sáng gắt, thiếu tương phản hoặc mờ.","textChars":53,"textLines":1,"bbox":[711,392,469,68]}
+{"kind":"shape","id":"sh/x4ne1wni","slide":8,"bbox":[688,491,8,8]}
+{"kind":"textbox","id":"sh/w3ed8r6x","slide":8,"text":"Grad-CAM","textPreview":"Grad-CAM","textChars":8,"textLines":1,"bbox":[711,486,469,28]}
+{"kind":"textbox","id":"sh/m9sb2x4v","slide":8,"text":"Có thể hiện vùng mô hình chú ý khi checkpoint Mamba cung cấp heatmap; bản MobileNetV2 hiện tại không có.","textPreview":"Có thể hiện vùng mô hình chú ý khi checkpoint Mamba cung cấp heatmap; bản MobileNetV2 hiện tại không có.","textChars":104,"textLines":1,"bbox":[711,522,469,68]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":""}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":18}
+{"kind":"textbox","id":"sh/eponml43","slide":9,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/1cfmhgne","slide":9,"text":"Đánh giá chưa có số liệu test","textPreview":"Đánh giá chưa có số liệu test","textChars":29,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/0b65obm9","slide":9,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/nex4jq5k","slide":9,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/mdonql4z","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/9gzml0nq","slide":9,"text":"70%","textPreview":"70%","textChars":3,"textLines":1,"bbox":[78,220,290,72]}
+{"kind":"textbox","id":"sh/ofq5svm5","slide":9,"text":"Train","textPreview":"Train","textChars":5,"textLines":1,"bbox":[78,305,290,34]}
+{"kind":"textbox","id":"sh/bih4na5w","slide":9,"text":"Học tham số\nChia theo lesion_id","textPreview":"Học tham số | Chia theo lesion_id","textChars":31,"textLines":2,"bbox":[78,354,300,82]}
+{"kind":"textbox","id":"sh/ah8nu54b","slide":9,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[392,286,54,44]}
+{"kind":"textbox","id":"sh/oza1gfyh","slide":9,"text":"15%","textPreview":"15%","textChars":3,"textLines":1,"bbox":[454,220,290,72]}
+{"kind":"textbox","id":"sh/p0ji9kf2","slide":9,"text":"Validation","textPreview":"Validation","textChars":10,"textLines":1,"bbox":[454,305,290,34]}
+{"kind":"textbox","id":"sh/2xsjepgb","slide":9,"text":"Chọn checkpoint\ntheo macro F1","textPreview":"Chọn checkpoint | theo macro F1","textChars":29,"textLines":2,"bbox":[454,354,300,82]}
+{"kind":"textbox","id":"sh/3y107axw","slide":9,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[768,286,54,44]}
+{"kind":"textbox","id":"sh/cnu1kzyd","slide":9,"text":"15%","textPreview":"15%","textChars":3,"textLines":1,"bbox":[830,220,290,72]}
+{"kind":"textbox","id":"sh/do3id4fy","slide":9,"text":"Test","textPreview":"Test","textChars":4,"textLines":1,"bbox":[830,305,290,34]}
+{"kind":"textbox","id":"sh/qlcjipgn","slide":9,"text":"Báo cáo sau cùng\nkhông dùng để chọn model","textPreview":"Báo cáo sau cùng | không dùng để chọn model","textChars":41,"textLines":2,"bbox":[830,354,300,82]}
+{"kind":"shape","id":"sh/bml0buxs","slide":9,"bbox":[78,474,1110,1.5]}
+{"kind":"textbox","id":"sh/0ru1ozyp","slide":9,"text":"Báo cáo dự kiến","textPreview":"Báo cáo dự kiến","textChars":15,"textLines":1,"bbox":[78,505,270,30]}
+{"kind":"textbox","id":"sh/lsn2h4fa","slide":9,"text":"Precision / recall / F1 từng lớp  •  Ma trận nhầm lẫn  •  High-risk recall (akiec, bcc, mel)","textPreview":"Precision / recall / F1 từng lớp  •  Ma trận nhầm lẫn  •  High-risk recall (akiec, bcc, mel)","textChars":92,"textLines":1,"bbox":[78,550,1090,56]}
+{"kind":"textbox","id":"sh/98ji147e","slide":9,"text":"Thư mục dự án hiện chưa có HAM10000 hoặc file results/*.json nên chưa thể đưa ra con số thực.","textPreview":"Thư mục dự án hiện chưa có HAM10000 hoặc file results/*.json nên chưa thể đưa ra con số thực.","textChars":93,"textLines":1,"bbox":[78,617,1100,34]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":""}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":14}
+{"kind":"textbox","id":"sh/q9sn69kb","slide":10,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/xc3mho32","slide":10,"text":"Ảnh gốc không lưu nếu người dùng không chọn","textPreview":"Ảnh gốc không lưu nếu người dùng không chọn","textChars":43,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/cbu58j2h","slide":10,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/zelojyl8","slide":10,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/ydcnatkn","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[78,224,58,35]}
+{"kind":"textbox","id":"sh/kzu5c32t","slide":10,"text":"Phân tích","textPreview":"Phân tích","textChars":9,"textLines":1,"bbox":[78,284,320,38]}
+{"kind":"textbox","id":"sh/725onyl4","slide":10,"text":"Ảnh được gửi đến backend DaSense đang chạy để xử lý.","textPreview":"Ảnh được gửi đến backend DaSense đang chạy để xử lý.","textChars":52,"textLines":1,"bbox":[78,344,310,120]}
+{"kind":"shape","id":"sh/m1cnetkj","slide":10,"bbox":[428,224,1.5,245]}
+{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[472,224,58,35]}
+{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"text":"Lưu tùy chọn","textPreview":"Lưu tùy chọn","textChars":12,"textLines":1,"bbox":[472,284,320,38]}
+{"kind":"textbox","id":"sh/q5gb21kb","slide":10,"text":"Ảnh thu nhỏ và kết quả chỉ vào Lịch sử khi bật ô lưu.","textPreview":"Ảnh thu nhỏ và kết quả chỉ vào Lịch sử khi bật ô lưu.","textChars":53,"textLines":1,"bbox":[472,344,310,120]}
+{"kind":"shape","id":"sh/r6pcv6lw","slide":10,"bbox":[822,224,1.5,245]}
+{"kind":"textbox","id":"sh/0bit8b2d","slide":10,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[866,224,58,35]}
+{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"text":"Quản lý dữ liệu","textPreview":"Quản lý dữ liệu","textChars":15,"textLines":1,"bbox":[866,284,320,38]}
+{"kind":"textbox","id":"sh/e9gb61k7","slide":10,"text":"Xóa mục ở trang Lịch sử; dữ liệu app nằm trong %LOCALAPPDATA%\\DaSense.","textPreview":"Xóa mục ở trang Lịch sử; dữ liệu app nằm trong %LOCALAPPDATA%\\DaSense.","textChars":70,"textLines":1,"bbox":[866,344,310,120]}
+{"kind":"shape","id":"sh/fapcz6ls","slide":10,"bbox":[78,525,1088,76]}
+{"kind":"textbox","id":"sh/ozitcv29","slide":10,"text":"Thống kê sử dụng chỉ ghi nhãn dự đoán và điểm; không ghi ảnh vào bảng phân tích.","textPreview":"Thống kê sử dụng chỉ ghi nhãn dự đoán và điểm; không ghi ảnh vào bảng phân tích.","textChars":80,"textLines":1,"bbox":[101,545,1040,38]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":""}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"DASENSE  /  TỔNG QUAN DỰ ÁN","textShapes":13}
+{"kind":"textbox","id":"sh/a90z21on","slide":11,"text":"DASENSE  /  TỔNG QUAN DỰ ÁN","textPreview":"DASENSE  /  TỔNG QUAN DỰ ÁN","textChars":27,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/xcryxg7y","slide":11,"text":"DaSense đã nối được trải nghiệm web với AI","textPreview":"DaSense đã nối được trải nghiệm web với AI","textChars":42,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/wbih4b6d","slide":11,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/n69grmpw","slide":11,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/250zy18b","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/98rytw72","slide":11,"text":"Bản hiện tại là prototype end-to-end:","textPreview":"Bản hiện tại là prototype end-to-end:","textChars":37,"textLines":1,"bbox":[78,214,980,38]}
+{"kind":"textbox","id":"sh/o7ih0r6h","slide":11,"text":"người dùng tải ảnh → hệ thống kiểm tra sơ bộ → mô hình xếp hạng 7 nhóm → website hiển thị tham khảo.","textPreview":"người dùng tải ảnh → hệ thống kiểm tra sơ bộ → mô hình xếp hạng 7 nhóm → website hiển thị tham khảo.","textChars":100,"textLines":1,"bbox":[78,270,1080,92]}
+{"kind":"shape","id":"sh/72t03qp0","slide":11,"bbox":[78,399,1080,1.5]}
+{"kind":"textbox","id":"sh/61kzalof","slide":11,"text":"ĐỂ KẾT LUẬN HIỆU QUẢ NGHIÊN CỨU","textPreview":"ĐỂ KẾT LUẬN HIỆU QUẢ NGHIÊN CỨU","textChars":31,"textLines":1,"bbox":[78,435,620,20]}
+{"kind":"shape","id":"sh/ofqtgnyt","slide":11,"bbox":[78,485,8,8]}
+{"kind":"textbox","id":"sh/9gza9sze","slide":11,"text":"Bổ sung dữ liệu","textPreview":"Bổ sung dữ liệu","textChars":15,"textLines":1,"bbox":[101,480,317,28]}
+{"kind":"textbox","id":"sh/mdobedg3","slide":11,"text":"HAM10000 và ảnh ngoài miền có nhãn rõ ràng.","textPreview":"HAM10000 và ảnh ngoài miền có nhãn rõ ràng.","textChars":43,"textLines":1,"bbox":[101,516,317,68]}
+{"kind":"shape","id":"sh/nehs7iho","slide":11,"bbox":[456,485,8,8]}
+{"kind":"textbox","id":"sh/0b6tc3yx","slide":11,"text":"Chạy đánh giá","textPreview":"Chạy đánh giá","textChars":13,"textLines":1,"bbox":[479,480,337,28]}
+{"kind":"textbox","id":"sh/1cfa58zi","slide":11,"text":"Đo recall từng lớp và nhóm nguy cơ cao trên test độc lập.","textPreview":"Đo recall từng lớp và nhóm nguy cơ cao trên test độc lập.","textChars":57,"textLines":1,"bbox":[479,516,337,68]}
+{"kind":"shape","id":"sh/epobatgr","slide":11,"bbox":[850,485,8,8]}
+{"kind":"textbox","id":"sh/zaxs3yhc","slide":11,"text":"Huấn luyện OOD","textPreview":"Huấn luyện OOD","textChars":14,"textLines":1,"bbox":[873,480,307,28]}
+{"kind":"textbox","id":"sh/cn6t83y1","slide":11,"text":"Thay cổng màu bằng bộ nhận diện ảnh da / ảnh khác.","textPreview":"Thay cổng màu bằng bộ nhận diện ảnh da / ảnh khác.","textChars":50,"textLines":1,"bbox":[873,516,307,68]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":""}
+{"kind":"slide","id":"sl/8f2psfyx","slide":12,"title":"DASENSE  /  ĐÁNH GIÁ HỆ THỐNG","textShapes":11}
+{"kind":"textbox","id":"sh/edk3ed4j","slide":12,"text":"DASENSE  /  ĐÁNH GIÁ HỆ THỐNG","textPreview":"DASENSE  /  ĐÁNH GIÁ HỆ THỐNG","textChars":29,"textLines":1,"bbox":[58,35,700,22]}
+{"kind":"textbox","id":"sh/1gbm9s3a","slide":12,"text":"Ưu điểm và hạn chế của DaSense","textPreview":"Ưu điểm và hạn chế của DaSense","textChars":30,"textLines":1,"bbox":[58,76,1165,68]}
+{"kind":"shape","id":"sh/0f2lgnmp","slide":12,"bbox":[58,157,1164,1.5]}
+{"kind":"textbox","id":"sh/ra943il8","slide":12,"text":"DaSense  •  Nhận diện tổn thương da từ ảnh","textPreview":"DaSense  •  Nhận diện tổn thương da từ ảnh","textChars":42,"textLines":1,"bbox":[58,676,900,20]}
+{"kind":"textbox","id":"sh/q903ad4n","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1170,674,50,22]}
+{"kind":"textbox","id":"sh/dcbm583y","slide":12,"text":"ƯU ĐIỂM","textPreview":"ƯU ĐIỂM","textChars":7,"textLines":1,"bbox":[78,206,420,20]}
+{"kind":"textbox","id":"sh/sb2lcnmd","slide":12,"text":"Dễ tiếp cận, hỗ trợ sàng lọc ban đầu","textPreview":"Dễ tiếp cận, hỗ trợ sàng lọc ban đầu","textChars":36,"textLines":1,"bbox":[78,244,478,112]}
+{"kind":"textbox","id":"sh/b6d4f2lc","slide":12,"text":"Tải ảnh hoặc chụp trực tiếp; xem điểm của 7 nhóm và cảnh báo ảnh tối, mờ. Lịch sử chỉ lưu khi người dùng chọn.","textPreview":"Tải ảnh hoặc chụp trực tiếp; xem điểm của 7 nhóm và cảnh báo ảnh tối, mờ. Lịch sử chỉ lưu khi người dùng chọn.","textChars":110,"textLines":1,"bbox":[78,382,478,118]}
+{"kind":"shape","id":"sh/a543mx4r","slide":12,"bbox":[623,205,2,350]}
+{"kind":"textbox","id":"sh/wvupgz6t","slide":12,"text":"HẠN CHẾ","textPreview":"HẠN CHẾ","textChars":7,"textLines":1,"bbox":[686,206,420,20]}
+{"kind":"textbox","id":"sh/xw3q94ne","slide":12,"text":"Chưa đủ bằng chứng để dùng chẩn đoán","textPreview":"Chưa đủ bằng chứng để dùng chẩn đoán","textChars":36,"textLines":1,"bbox":[686,244,490,82]}
+{"kind":"textbox","id":"sh/atc7epon","slide":12,"text":"Mô hình chỉ nhận diện 7 nhãn HAM10000; bệnh khác có thể bị xếp nhầm. Chưa có số liệu test độc lập. Kết quả cần bác sĩ xác nhận.","textPreview":"Mô hình chỉ nhận diện 7 nhãn HAM10000; bệnh khác có thể bị xếp nhầm. Chưa có số liệu test độc lập. Kết quả cần bác sĩ xác nhận.","textChars":127,"textLines":1,"bbox":[686,355,475,142]}
+{"kind":"shape","id":"sh/bulo7u58","slide":12,"bbox":[686,530,470,48]}
+{"kind":"textbox","id":"sh/orapcf6h","slide":12,"text":"Cần kiểm thử độc lập trên dữ liệu mới.","textPreview":"Cần kiểm thử độc lập trên dữ liệu mới.","textChars":38,"textLines":1,"bbox":[704,541,438,28]}
+{"kind":"notes","id":"nt/8f2psfyx","slide":12,"text":""}

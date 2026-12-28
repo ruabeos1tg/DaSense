@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài viết – DaSense</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+        <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="58 24" transform="rotate(-60 16 16)" />
+        <circle cx="16" cy="16" r="5" fill="currentColor" />
+      </svg>
+        DaSense
+      </a>
+      <form id="searchForm" class="search" role="search">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input id="searchInput" type="search" placeholder="Tìm bệnh, bài viết…" aria-label="Tìm trong trang" autocomplete="off" />
+        <div id="searchList" class="search-list" hidden></div>
+      </form>
+      <button id="remindBtn" class="icon" type="button" aria-label="Đặt lịch nhắc tự kiểm tra da" title="Đặt lịch nhắc tự kiểm tra da"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="2" /><path d="M4 10h16M8.5 3v4M15.5 3v4M9 15l2 2 4-4" /></svg></button>
+      <button id="themeBtn" class="icon" type="button" aria-label="Đổi nền sáng hoặc tối" title="Đổi nền sáng hoặc tối"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor" /></svg></button>
+      <div id="account" class="account"></div>
+    </div>
+    <nav aria-label="Trang">
+      <div class="wrap">
+        <a href="index.html">Trang chủ</a>
+        <a href="soi-da.html">Soi da</a>
+        <a href="cam-nang.html" aria-current="page">Cẩm nang da</a>
+        <a href="benh.html">7 nhóm bệnh</a>
+        <a href="lich-su.html">Lịch sử</a>
+        <a id="adminLink" href="admin.html" hidden>Quản trị</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <p class="crumb"><a href="index.html">Trang chủ</a> <span aria-hidden="true">›</span> <a href="cam-nang.html">Cẩm nang da</a></p>
+    <article id="article" class="article"></article>
+    <section class="block"><h2>Bài khác</h2><div id="others" class="cards"></div></section>
+  </main>
+
+  <div class="fabs">
+    <button id="topBtn" class="fab" type="button" aria-label="Lên đầu trang" hidden><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5" /></svg></button>
+    <a id="cameraFab" class="fab main" href="soi-da.html?chup=1" aria-label="Chụp ảnh da"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" /><circle cx="12" cy="13" r="3.5" /></svg></a>
+  </div>
+
+  <dialog id="remindBox" aria-labelledby="remindTitle">
+    <form method="dialog">
+      <h2 id="remindTitle">Nhắc tự kiểm tra da</h2>
+      <p>Chọn ngày bắt đầu. Bạn sẽ nhận một file lịch, mở bằng Google Calendar, Outlook hoặc lịch điện thoại. Lịch lặp lại mỗi tháng.</p>
+      <label>Ngày bắt đầu <input type="date" id="remindDate" required /></label>
+      <div class="actions">
+        <button id="remindSave" class="btn primary" type="button">Tải lịch nhắc</button>
+        <button class="btn" value="cancel" formnovalidate>Đóng</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="art.js"></script>
+  <script src="content.js"></script>
+  <script src="common.js"></script>
+  <script src="articles.js"></script>
+</body>
+</html>
